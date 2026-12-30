@@ -1,0 +1,23 @@
+modLoader="javafml"
+loaderVersion="[68,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="aifriend"
+version="1.0.0"
+displayName="AI Friend"
+description="A companion who mines, chops, farms and trades."
+
+[[dependencies.aifriend]]
+    modId="forge"
+    mandatory=true
+    versionRange="[68,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.aifriend]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[26.4.1,27.1)"
+    ordering="NONE"
+    side="BOTH"
